@@ -1,0 +1,24 @@
+{
+  "Name": "University of Utah NeuroRobotics Lab - Wrist EMG Electrode Placement & Size Recordings",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Olsen, Connor"
+  ],
+  "EthicsApprovals": [
+    "Participants gave consent prior to the experiment under the University of Utah Institutional Review Board number 00098851."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/embc58623.2025.11253120"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.24331098",
+      "DOI": "10.5281/zenodo.24331098",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

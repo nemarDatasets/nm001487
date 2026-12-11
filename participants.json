@@ -1,0 +1,34 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "study": {
+    "Description": "Upstream sub-study cohort (Study_1_Placement vs Study_2_Size)"
+  },
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "age": {
+    "Description": "Participant age in years",
+    "Units": "years"
+  },
+  "wrist_circumference_in": {
+    "Description": "Wrist circumference in inches",
+    "Units": "inches"
+  },
+  "forearm_circumference_in": {
+    "Description": "Forearm circumference in inches",
+    "Units": "inches"
+  },
+  "tested_side": {
+    "Description": "Tested upper limb side",
+    "Levels": {
+      "R": "Right",
+      "L": "Left"
+    }
+  }
+}

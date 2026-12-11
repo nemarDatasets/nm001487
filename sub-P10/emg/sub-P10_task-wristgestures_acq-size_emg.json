@@ -1,0 +1,17 @@
+{
+  "TaskName": "wristgestures",
+  "TaskDescription": "Continuous 1000 Hz Blackrock sEMG recording during 17 single-finger, multi-finger, and wrist gestures (10 repetitions each) from Study 2 (Electrode Size).",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 60.0,
+  "EMGChannelCount": 64,
+  "MiscChannelCount": 0,
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Custom-made surface EMG electrode array sleeves positioned around the wrist and forearm (Study 1: proximal/distal wrist/forearm placement; Study 2: 5, 9, and 13 mm diameter electrodes).",
+  "EMGReference": "unipolar",
+  "Manufacturer": "Blackrock Neurotech",
+  "ManufacturersModelName": "Neuroport / Grapevine NIP (NS2 1000 Hz)",
+  "InstitutionName": "University of Utah",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1657.6,
+  "RecordingType": "continuous"
+}

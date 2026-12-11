@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-EMG EDF conversion of 36 continuous 1000 Hz Blackrock .ns2 recordings (16.22 h, 36 participants) from Zenodo doi:10.5281/zenodo.24331098.
